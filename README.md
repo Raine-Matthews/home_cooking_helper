@@ -10,5 +10,5 @@ Key Features:
 
 * Interactive Interface: Utilises structured menu loops to provide a user-friendly and efficient browsing experience.
 
-* Lifestyle Integration: Developed to assist with cost-effective, healthy eating as part of a   personal financial and resource planning system.
+* Lifestyle Integration: Developed to assist with cost-effective, healthy eating as part of a personal financial and resource planning system.
 
